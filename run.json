@@ -1,0 +1,53 @@
+{
+  "data_kind": "SYNTHETIC \u2014 NOT MARKET EVIDENCE",
+  "input_sha256": null,
+  "settings": {
+    "csv": null,
+    "demo": true,
+    "output": "demo_results",
+    "backend": "numpy",
+    "lookback": 10,
+    "units": 10,
+    "epochs": 100,
+    "batch_size": 10,
+    "patience": 12,
+    "horizons": [
+      1,
+      7,
+      30,
+      60
+    ],
+    "stride": 1,
+    "seed": 42,
+    "demo_days": 650
+  },
+  "horizons": [
+    1,
+    7,
+    30,
+    60
+  ],
+  "n_observations": 650,
+  "train": [
+    "2020-01-01",
+    "2021-03-29"
+  ],
+  "validation": [
+    "2021-03-30",
+    "2021-07-05"
+  ],
+  "test": [
+    "2021-07-06",
+    "2021-10-11"
+  ],
+  "scaler_log_min": 4.315289082039074,
+  "scaler_log_max": 4.894884969747779,
+  "best_epoch": 100,
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "matplotlib": "3.10.8"
+  }
+}

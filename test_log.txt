@@ -1,0 +1,14 @@
+test_csv_validation (test_pipeline.TestData.test_csv_validation) ... ok
+test_split (test_pipeline.TestData.test_split) ... ok
+test_train_only_scaling (test_pipeline.TestData.test_train_only_scaling) ... ok
+test_windows_are_causal (test_pipeline.TestData.test_windows_are_causal) ... ok
+test_alignment_and_no_future_context (test_pipeline.TestLSTM.test_alignment_and_no_future_context) ... ok
+test_bptt_finite_differences (test_pipeline.TestLSTM.test_bptt_finite_differences) ... ok
+test_known_metrics (test_pipeline.TestLSTM.test_known_metrics) ... ok
+test_learning_and_restore (test_pipeline.TestLSTM.test_learning_and_restore) ... ok
+test_recursive_scaling (test_pipeline.TestLSTM.test_recursive_scaling) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.061s
+
+OK
