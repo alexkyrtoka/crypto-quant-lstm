@@ -1,4 +1,5 @@
 # Cryptocurrency Price Forecasting with LSTM
+[![Tests](https://github.com/alexkyrtoka/crypto-quant-lstm/actions/workflows/tests.yml/badge.svg)](https://github.com/alexkyrtoka/crypto-quant-lstm/actions/workflows/tests.yml)
 
 **Oleksii Kyrtoka · Applied Mathematics · Research portfolio**
 
